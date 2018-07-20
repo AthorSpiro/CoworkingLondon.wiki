@@ -12,7 +12,7 @@ The gig economy spans a range of sectors including transport, retail and food, w
 
 **Impacting White Collared Workers & Freelancers**
 
-Surveys show the top four reasons workers are flocking to the gig economy are flexible work schedules, quick remuneration, no boss and an improved work-life balance. All similar reasons for running your own business or becoming an entrepreneur. Although great reasons for workers focusing on deliveries, what does this mean for white-collared workers who need somewhere to work, step in [Coworking London](http://www.leadcandy.co.uk/). 
+Surveys show the top four reasons workers are flocking to the gig economy are flexible work schedules, quick remuneration, no boss and an improved work-life balance. All similar reasons for running your own business or becoming an entrepreneur. Although great reasons for workers focusing on deliveries, what does this mean for white-collared workers who need somewhere to work, step in [**Coworking London**](http://www.leadcandy.co.uk/). 
 
 A traditional workspace can be a great option. It provides long-term financial security in the form of a lease and the ability to reflect your brand within the workspace for visiting clients. However there’s a problem, many landlords will want to see years of company accounts and strong projected financials, which isn’t always easy to come by if you own a newly formed business. This leaves the option of serviced offices, coworking or working from home.
 
@@ -24,4 +24,4 @@ The popularity of coworking spaces such as WeWork is partly explained by freelan
 
 We feel the trend of the coworking evolution will continue to gather pace as rising cost of a traditional business real estate pushes businesses further out of London, and workers will continue to adopt the idea of temporary and remote offices. 
 
-To find out more about the areas that LeadCandy cover in London, check out our London Coworking Guide and we look forward to helping you find your next coworking space.
+To find out more about the areas that [LeadCandy](http://www.leadcandy.co.uk/) cover in London, check out our [London Coworking Guide](http://www.leadcandy.co.uk/area-guide-london-coworking/) and we look forward to helping you find your next coworking space.
